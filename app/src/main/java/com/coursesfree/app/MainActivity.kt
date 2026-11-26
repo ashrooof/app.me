@@ -188,8 +188,7 @@ private fun HeroCard() {
                 Text("مسار تعلّم جديد", color = Mint, fontSize = 11.sp, fontWeight = FontWeight.Bold)
             }
             Spacer(Modifier.height(12.dp))
-            Text("استثمر في نفسك،
-فالمعرفة تصنع مستقبلك.", color = Color.White, fontSize = 20.sp, lineHeight = 29.sp, fontWeight = FontWeight.ExtraBold)
+            Text("استثمر في نفسك،\nفالمعرفة تصنع مستقبلك.", color = Color.White, fontSize = 20.sp, lineHeight = 29.sp, fontWeight = FontWeight.ExtraBold)
             Spacer(Modifier.height(12.dp))
             Text("اكتشف دورات مختارة وابدأ اليوم  ←", color = Color(0xFFD7D1FF), fontSize = 11.sp)
         }
